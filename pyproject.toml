@@ -1,0 +1,19 @@
+[tool.poetry]
+name = "budgettravelplanner"
+version = "0.1.0"
+description = "Find affordable travel destinations based on your budget and travel dates."
+authors = ["Femirins <femirins@proton.me>"]
+license = "MIT"
+
+[tool.poetry.dependencies]
+python = "^3.10"
+requests = "^2.31.0"
+click = "^8.1.7"
+rich = "^13.7.0"
+
+[tool.poetry.scripts]
+budget_travel = "budgettravelplanner.cli:main"
+
+[build-system]
+requires = ["poetry-core>=1.0.0"]
+build-backend = "poetry.core.masonry.api"
